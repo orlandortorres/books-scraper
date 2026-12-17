@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Book catalog report</title>
+<style>
+body { font-family: Segoe UI, Arial, sans-serif; background: #f3f5f9; color: #1d2733; margin: 0; }
+header { background: #1f3a5f; color: #fff; padding: 18px 32px; font-size: 20px; font-weight: 600; }
+main { max-width: 920px; margin: 24px auto; display: grid; gap: 18px; }
+section { background: #fff; border-radius: 8px; padding: 18px 22px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+h2 { font-size: 17px; margin: 0 0 12px; }
+.stats { display: flex; gap: 14px; }
+.stat { flex: 1; background: #eef2f8; border-radius: 6px; padding: 12px; }
+.stat b { display: block; font-size: 24px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+td, th { text-align: left; padding: 7px 8px; border-bottom: 1px solid #e6e9ef; }
+th { background: #eef2f8; }
+.bar { height: 12px; background: #3a6ea5; border-radius: 3px; }
+a { color: #1f3a5f; }
+</style></head><body>
+<header>Book catalog report</header>
+<main>
+<section class="stats">
+  <div class="stat"><b>1000</b>books collected</div>
+  <div class="stat"><b>196</b>five-star books</div>
+  <div class="stat"><b>1000</b>in stock</div>
+  <div class="stat"><b>£35.07</b>average price</div>
+</section>
+<section><h2>Books by star rating</h2>
+<table><tr><th>Stars</th><th>Books</th><th style="width:40%"></th><th>Average price</th><th>Cheapest</th></tr><tr><td>★★★★★</td><td>196</td><td><div class="bar" style="width:87%"></div></td><td>£35.37</td><td>£10.00</td></tr><tr><td>★★★★</td><td>179</td><td><div class="bar" style="width:79%"></div></td><td>£36.09</td><td>£10.01</td></tr><tr><td>★★★</td><td>203</td><td><div class="bar" style="width:90%"></div></td><td>£34.69</td><td>£10.16</td></tr><tr><td>★★</td><td>196</td><td><div class="bar" style="width:87%"></div></td><td>£34.81</td><td>£10.02</td></tr><tr><td>★</td><td>226</td><td><div class="bar" style="width:100%"></div></td><td>£34.56</td><td>£10.40</td></tr></table>
+</section>
+<section><h2>Cheapest five-star books</h2>
+<table><tr><th>Title</th><th>Price</th></tr><tr><td><a href="https://books.toscrape.com/catalogue/an-abundance-of-katherines_362/index.html">An Abundance of Katherines</a></td><td>£10.00</td></tr><tr><td><a href="https://books.toscrape.com/catalogue/greek-mythic-history_698/index.html">Greek Mythic History</a></td><td>£10.23</td></tr><tr><td><a href="https://books.toscrape.com/catalogue/the-power-greens-cookbook-140-delicious-superfood-recipes_410/index.html">The Power Greens Cookbook: 140 Delicious Superfood Recipes</a></td><td>£11.05</td></tr><tr><td><a href="https://books.toscrape.com/catalogue/dear-mr-knightley_684/index.html">Dear Mr. Knightley</a></td><td>£11.21</td></tr><tr><td><a href="https://books.toscrape.com/catalogue/the-darkest-corners_399/index.html">The Darkest Corners</a></td><td>£11.33</td></tr><tr><td><a href="https://books.toscrape.com/catalogue/naturally-lean-125-nourishing-gluten-free-plant-based-recipes-all-under-300-calories_479/index.html">Naturally Lean: 125 Nourishing Gluten-Free, Plant-Based Recipes--All Under 300 Calories</a></td><td>£11.38</td></tr><tr><td><a href="https://books.toscrape.com/catalogue/fruits-basket-vol-2-fruits-basket-2_100/index.html">Fruits Basket, Vol. 2 (Fruits Basket #2)</a></td><td>£11.64</td></tr><tr><td><a href="https://books.toscrape.com/catalogue/old-school-diary-of-a-wimpy-kid-10_723/index.html">Old School (Diary of a Wimpy Kid #10)</a></td><td>£11.83</td></tr></table>
+</section>
+</main></body></html>
